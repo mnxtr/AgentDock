@@ -23,7 +23,7 @@
     "@google/generative-ai": "^0.24.0",
     "@upstash/redis": "^1.34.6",
     "@vercel/kv": "^1.0.1",
-    "ai": "4.2.0",
+    "ai": "5.0.52",
     "openai": "^4.83.0",
     "sentiment": "^5.0.2",
     "string-comparisons": "^0.0.20"
